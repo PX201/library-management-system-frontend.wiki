@@ -24,13 +24,16 @@ Upon clicking the Admin button, users are redirected to the Login Page. Here, us
 
 Successful login leads to the Dashboard, offering a comprehensive view of the application's features:
 
- -The top-right corner displays a dropdown menu based on user roles:
+ - The top-right corner displays a dropdown menu based on user roles:
   - For users with an **Admin** role:
     - The dropdown shows sections for **Account**, **Users**, and **Logout**.
   - For users with a **Librarian** role:
     - The dropdown shows sections for **Account** and **Logout**.
 
-![Dropdown for Admin](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/33-admin_Dropdown.png)    ![Dropdown for Admin](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/34-librarian_Dropdown.png)
+![Dropdown for Admin](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/33-admin_Dropdown.png)    
+
+![Dropdown for Admin](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/34-librarian_Dropdown.png)
+
 
 - The off-canvas sidebar becomes available post-authentication providing easy navigation to various sections:
   - **Books:** Manages book-related operations.
@@ -60,7 +63,9 @@ For users with an **Admin** role, the **Users** section displays all users with 
 - Admins can manage user roles and perform necessary actions.
 
 ![Users Page - Admin Only](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/39-users_list.png)
+
 ![Users Page - Admin Only](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/40-edit_user_roles.png)
+
 ![Users Page - Admin Only](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/41-success_editing.png)
 
 
@@ -76,10 +81,13 @@ The **Logout** section allows users to log out from the application:
 Under the **Books** dropdown, users can access various functionalities:
 
 #### Book Issue (Check-out)
+
 Facilitate the process of borrowing books, users can check out books using this functionality.
 
 ![Book Issue](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/5-book_Issue1.png)
+
 ![Book Issue](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/7-book_Issue3.png)
+
 ![Book Issue](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/9-book_Issue5.png)
 
 -Users are redirected to the Dashboard with the option of viewing and printing the receipt.
@@ -87,12 +95,17 @@ Facilitate the process of borrowing books, users can check out books using this 
 ![Book Issue receipt](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/10-book_Issue_redirect_to_dashboard.png)
 
 #### Book Return
+
 Book return manages the check-in process for returning books to the library.
+
 -Users can access every transaction by the **Transaction Number** (can be found on the receipt) or the **Borrower number** and the **Book ISBN**.
 
 ![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/12-book_Return2.png)
+
 ![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/11-book_Return1.png)
+
 ![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/13-book_Return3.png)
+
 ![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/14-book_Return4.png)
 
 -Users are redirected to the Dashboard with the option of viewing and printing the receipt.
@@ -100,8 +113,8 @@ Book return manages the check-in process for returning books to the library.
 ![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/15-book_Return_Redirect_To_Dashboard.png)
 
 
-
 #### Book Lookup
+
 The Book Lookup page displays existing books and offers search functionality based on title, author, or book ISBN:
 
 ![Book Lookup](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/16-book_look-up1.png)
@@ -109,7 +122,9 @@ The Book Lookup page displays existing books and offers search functionality bas
 -Users can search using keywords related to the title, author, or ISBN to find specific books.
 
 ![Book Lookup By Author](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/18-book_look-up2.png)
+
 ![Book Lookup By Title](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/19-book_look-up3.png)
+
 ![Book Lookup By ISBN](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/20-book_look-up4.png)
 
 -Clicking on a book redirects users to the Book Info page.
