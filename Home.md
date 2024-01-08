@@ -1,6 +1,3 @@
-Absolutely, let's create an example structure for your wiki page:
-
----
 
 ## Library Management System - Visual Guide
 
@@ -39,22 +36,38 @@ Successful login leads to the Dashboard, offering a comprehensive view of the ap
 Under the **Books** dropdown, users can access various functionalities:
 
 #### Book Issue (Check-out)
-Facilitate the process of borrowing books, users can check-out books using this functionality.
+Facilitate the process of borrowing books, users can check out books using this functionality.
 
-![Book Issue]()
-![Book Issue]()
+![Book Issue](https://drive.google.com/file/d/1k6K2Lf3sW_-uHm-AyE7SUVPLpLCkijqa/view?usp=drive_link)
+![Book Issue](https://drive.google.com/file/d/1r10JVnQbtBqzPI6vF66dLYhatXhN9-tw/view?usp=drive_link)
+![Book Issue](https://drive.google.com/file/d/1HrOzZZDVIEzxNDfy_XfD1v5lIc01Oveb/view?usp=drive_link)
+
+-Users are redirected to the Dashboard with the option of viewing and printing the receipt.
+
+![Book Issue receipt](https://drive.google.com/file/d/1tCXIew2SPVzTyixqbxR4o6fc4524AKTX/view?usp=drive_link)
 
 #### Book Return
+Book return manages the check-in process for returning books to the library.
+-Users can access every transaction by the **Transaction Number** (can be found on the receipt) or the **Borrower number** and the **Book ISBN**.
 
-[Insert Screenshot: Book Return Page]
+![Book Return](https://drive.google.com/file/d/1MwU9uuiU1MNGCiTQsauecfPPQ2HGNvDe/view?usp=drive_link)
+![Book Return](https://drive.google.com/file/d/1i6N9iOwgAdcHKYq-ke4Tk20OdG4R7ney/view?usp=drive_link)
+![Book Return](https://drive.google.com/file/d/1H4XyUWWRttcAU6yWtZtkD7FnZ8y3fyDp/view?usp=drive_link)
+![Book Return](https://drive.google.com/file/d/1MTYaxq0nB1XA3ySd6H2B6YO2zrPj59rH/view?usp=drive_link)
 
-#### New Book
+-Users are redirected to the Dashboard with the option of viewing and printing the receipt.
 
-[Insert Screenshot: New Book Page]
+![Book Return](https://drive.google.com/file/d/13h3JE9yZ964bItrA6sPCIMSWj6IK0iVZ/view?usp=drive_link)
+
+
 
 #### Book Lookup
 
 [Insert Screenshot: Book Lookup Page]
+
+#### New Book
+Users can use this page to add a new book and can add other non-existed genres.
+[New Book]
 
 ### Borrowers Section
 
@@ -79,7 +92,3 @@ Under the **Reports** dropdown, users can access transactional reports:
 ### Conclusion
 
 This visual guide serves as an aid to understand the navigation and functionalities of our Library Management System. We hope this visual walkthrough enhances your experience in exploring our application.
-
----
-
-This is an example structure showcasing how you can describe each section of your application and reserve spaces for screenshots. Simply replace the placeholders with the actual content and screenshots you have for each respective section to create a comprehensive visual guide in your wiki.
