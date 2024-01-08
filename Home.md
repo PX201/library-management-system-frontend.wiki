@@ -62,8 +62,14 @@ Book return manages the check-in process for returning books to the library.
 
 
 #### Book Lookup
+The Book Lookup page displays existing books and offers search functionality based on title, author, or book ISBN:
 
-[Insert Screenshot: Book Lookup Page]
+![Book Lookup](https://drive.google.com/file/d/1FQ343miDfi6n_dtzs8UJXWI-asYBTnhU/view?usp=drive_link)
+
+-Users can search using keywords related to the title, author, or ISBN to find specific books.
+
+![Book Lookup]()
+![Book Lookup]()
 
 #### New Book
 Users can use this page to add a new book and can add other non-existed genres.
