@@ -12,13 +12,14 @@ The Home Page serves as the entry point to the LMS. To access the administrative
 1. Click on the **Admin** button located at the top-right corner.
 2. This action will direct you to the **Login Page**.
 
-![Home Page](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/1-home_page.png)
+![Home Page](https://github.com/PX201/library-management-system-frontend/assets/47940353/04a936ba-03d5-421d-9cb0-6a2473d787e9)
+
 
 ### Login Page
 
 Upon clicking the Admin button, users are redirected to the Login Page. Here, users can authenticate themselves to access the dashboard.
 
-![Login Page](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/2-%20login_page.png)
+![Login Page](https://github.com/PX201/library-management-system-frontend/assets/47940353/66ba003d-5c2c-47de-b602-14186f9c9056)
 
 ### Dashboard
 
@@ -30,9 +31,11 @@ Successful login leads to the Dashboard, offering a comprehensive view of the ap
   - For users with a **Librarian** role:
     - The dropdown shows sections for **Account** and **Logout**.
 
-![Dropdown for Admin](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/33-admin_Dropdown.png)    
+![Dropdown for Admin](https://github.com/PX201/library-management-system-frontend/assets/47940353/e9458ce6-ad2c-4f27-8af9-6893931089ac)
 
-![Dropdown for Admin](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/34-librarian_Dropdown.png)
+
+![Dropdown for Admin](https://github.com/PX201/library-management-system-frontend/assets/47940353/bbbcf56b-afd1-4ca8-8084-bc307c5a828b)
+
 
 
 - The off-canvas sidebar becomes available post-authentication providing easy navigation to various sections:
@@ -40,7 +43,7 @@ Successful login leads to the Dashboard, offering a comprehensive view of the ap
   - **Borrowers:** Manages borrower-related functionalities.
   - **Reports:** Accesses transactional reports.
 
-![Dashboard & Off-canvas](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/4-dashboard2%20.png)
+![Dashboard & Off-canvas](https://github.com/PX201/library-management-system-frontend/assets/47940353/8bf5ba89-40ff-4b70-bb1c-7619509bc3b2)
 
 
 ### Account Section
@@ -49,11 +52,14 @@ Under the **Account** section, users can view their information and perform upda
 
 - Users can access and update their information, including password changes.
 
-![Account Page](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/35-user_Info.png)
+![Account Page](https://github.com/PX201/library-management-system-frontend/assets/47940353/740b4463-ed8d-4852-9e69-294bf4c7dfbe)
 
-![Account Page](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/36-user_Edit_Info.png)
 
-![Account Page](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/38-password_change.png)
+![Account Page](https://github.com/PX201/library-management-system-frontend/assets/47940353/1cfd84d4-ddc3-4a1b-8dbe-d558a990bc9f)
+
+
+![Account Page](https://github.com/PX201/library-management-system-frontend/assets/47940353/0116e731-9b77-499a-aad3-fbc9d8c54413)
+
 
 
 ### Users Section (Admin Only)
@@ -62,11 +68,14 @@ For users with an **Admin** role, the **Users** section displays all users with 
 
 - Admins can manage user roles and perform necessary actions.
 
-![Users Page - Admin Only](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/39-users_list.png)
+![Users Page - Admin Only](https://github.com/PX201/library-management-system-frontend/assets/47940353/6835115c-186d-46ac-8477-de407aa4c66e)
 
-![Users Page - Admin Only](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/40-edit_user_roles.png)
 
-![Users Page - Admin Only](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/41-success_editing.png)
+![Users Page - Admin Only](https://github.com/PX201/library-management-system-frontend/assets/47940353/270a8c66-c5c3-453b-aa7c-e048f7191e93)
+
+
+![Users Page - Admin Only](https://github.com/PX201/library-management-system-frontend/assets/47940353/f08f8757-5d18-4ac6-9364-fdb78ea64272)
+
 
 
 ### Logout Section
@@ -84,15 +93,18 @@ Under the **Books** dropdown, users can access various functionalities:
 
 Facilitate the process of borrowing books, users can check out books using this functionality.
 
-![Book Issue](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/5-book_Issue1.png)
+![Book Issue](https://github.com/PX201/library-management-system-frontend/assets/47940353/0d5d474c-be32-4681-b44c-945ba3f292a1)
 
-![Book Issue](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/7-book_Issue3.png)
+![Book Issue](https://github.com/PX201/library-management-system-frontend/assets/47940353/ad60b45a-91be-4ff5-a84c-99fb8e811dfc)
 
-![Book Issue](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/9-book_Issue5.png)
+
+![Book Issue](https://github.com/PX201/library-management-system-frontend/assets/47940353/9bf957d7-6836-46ad-863d-05abbba4b9d6)
+
 
 -Users are redirected to the Dashboard with the option of viewing and printing the receipt.
 
-![Book Issue receipt](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/10-book_Issue_redirect_to_dashboard.png)
+![Book Issue receipt](https://github.com/PX201/library-management-system-frontend/assets/47940353/ee099fff-fdd4-49e6-ac96-11914dca60b9)
+
 
 #### Book Return
 
@@ -100,44 +112,56 @@ Book return manages the check-in process for returning books to the library.
 
 -Users can access every transaction by the **Transaction Number** (can be found on the receipt) or the **Borrower number** and the **Book ISBN**.
 
-![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/12-book_Return2.png)
+![Book Return](https://github.com/PX201/library-management-system-frontend/assets/47940353/c9ea9a9f-f194-4cfb-afbf-6d6f5bc23275)
 
-![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/11-book_Return1.png)
 
-![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/13-book_Return3.png)
+![Book Return](https://github.com/PX201/library-management-system-frontend/assets/47940353/d4fce6db-751d-4107-94f2-b846ca9657f9)
 
-![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/14-book_Return4.png)
+
+![Book Return](https://github.com/PX201/library-management-system-frontend/assets/47940353/a78a3cd8-0c4a-44cf-9750-59aaa4274a0c)
+
+
+![Book Return](https://github.com/PX201/library-management-system-frontend/assets/47940353/9582ac36-5e8b-4d35-8411-b16d5ebc25e9)
+
 
 -Users are redirected to the Dashboard with the option of viewing and printing the receipt.
 
-![Book Return](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/15-book_Return_Redirect_To_Dashboard.png)
+![Book Return](https://github.com/PX201/library-management-system-frontend/assets/47940353/6f2e733d-3d6a-440b-bc7c-24712f9ed4ff)
+
 
 
 #### Book Lookup
 
 The Book Lookup page displays existing books and offers search functionality based on title, author, or book ISBN:
 
-![Book Lookup](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/16-book_look-up1.png)
+![Book Lookup](https://github.com/PX201/library-management-system-frontend/assets/47940353/625ef35f-8686-467d-b2bf-299b107d017e)
+
 
 -Users can search using keywords related to the title, author, or ISBN to find specific books.
 
-![Book Lookup By Author](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/18-book_look-up2.png)
+![Book Lookup By Author](https://github.com/PX201/library-management-system-frontend/assets/47940353/af9d1cb4-ea7b-4bea-aa81-c9d2e6518ae3)
 
-![Book Lookup By Title](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/19-book_look-up3.png)
 
-![Book Lookup By ISBN](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/20-book_look-up4.png)
+![Book Lookup By Title](https://github.com/PX201/library-management-system-frontend/assets/47940353/a43db92b-54eb-4c95-906a-7ccf98518daf)
+
+
+![Book Lookup By ISBN](https://github.com/PX201/library-management-system-frontend/assets/47940353/09787985-6a36-4af8-8416-e9b75acacd30)
+
 
 -Clicking on a book redirects users to the Book Info page.
 
-![Book Book Info](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/21-view_Book_Info.png)
+![Book Book Info](https://github.com/PX201/library-management-system-frontend/assets/47940353/5d0ab8bf-670d-4831-8fab-e95dce1ad2b5)
 
-![Book Book Info](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/22-edit_Book_Info.png)
+
+![Book Book Info](https://github.com/PX201/library-management-system-frontend/assets/47940353/9cb33519-a374-46cc-8c92-34099af97065)
+
 
 
 #### New Book
-Users can use this page to add a new book and can add other non-existed genres.
+Users can add a new book and another non-existed genre to this page.
 
-![New Book](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/23-add_New_Book.png)
+![New Book](https://github.com/PX201/library-management-system-frontend/assets/47940353/8a4d885a-99b9-41dd-a86b-74b858344e76)
+
 
 ### Borrowers Section
 
@@ -147,23 +171,29 @@ Under the **Borrowers** dropdown, users can perform the following actions:
 The Borrower Lookup page displays all borrowers and facilitates searching using keywords (email, phone number, or last four digits of the phone number):
 
 -Users can search for specific borrowers based on keywords.
-![Borrower Lookup](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/24-borrower_look-Up.png)
+![Borrower Lookup](https://github.com/PX201/library-management-system-frontend/assets/47940353/ea37efe9-74e8-4f8f-a31a-e03ebae4c139)
+
 
 -Clicking on a borrower redirects users to the Borrower Info page.
 
-![Borrower Info](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/25-view_Borrower_Info.png)
+![Borrower Info](https://github.com/PX201/library-management-system-frontend/assets/47940353/1db23e5a-6256-473c-96ec-232487e482a3)
 
-![Borrower Info editing](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/26-edit_Borrower_Info.png)
 
-![Borrower Info edited](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/27-success_editing.png)
+![Borrower Info editing](https://github.com/PX201/library-management-system-frontend/assets/47940353/418b2c02-071a-4bc6-8769-372b06005a8b)
 
-![Borrower Info Histories](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/28-borrowing_hostory.png)
+
+![Borrower Info edited](https://github.com/PX201/library-management-system-frontend/assets/47940353/8eba260d-8db7-44b0-96d8-a5a73eee735d)
+
+
+![Borrower Info Histories](https://github.com/PX201/library-management-system-frontend/assets/47940353/bf0c3672-0b37-4b8f-aa7a-aceb0bc02954)
+
 
 #### New Borrower
 
 -Users can enter details and add a new borrower to the system.
 
-![New Borrower](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/29-add_New_Borrower.png)
+![New Borrower](https://github.com/PX201/library-management-system-frontend/assets/47940353/0d094faf-fac9-429f-9fc6-90cbca63f48f)
+
 
 ### Reports Section
 
@@ -174,16 +204,18 @@ The Transactions Look-up page displays all transactions and allows searching bas
 
 -Users can search for specific transactions based on various parameters.
 
-![Transactions Look-Up](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/30-all_Transactions.png)
+![Transactions Look-Up](https://github.com/PX201/library-management-system-frontend/assets/47940353/3eaae82b-0a73-4521-b44c-87a423cc1c90)
+
 
 -Clicking on a transaction number redirects users to the Transaction Info page.
-![Transaction info](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/31-transacton_Info.png)
-![Transaction info](https://github.com/aimanlahmamsi/screenshots/blob/master/LMS_Screenshots/32-edit_Transaction_Info.png)
+![Transaction info](https://github.com/PX201/library-management-system-frontend/assets/47940353/85ce511e-6b99-42f5-ba9c-abd664eba7cd)
+![Transaction info](https://github.com/PX201/library-management-system-frontend/assets/47940353/4d77d048-ffd0-4d10-bf27-4d44290950a9)
+
 
 
 ### Conclusion
 
-This visual guide serves as an aid to understanding the navigation and functionalities of The Library Management System. I hope this visual walkthrough enhances your experience in exploring the application.
+This visual guide serves as an aid to understanding the navigation and functionalities of The Library Management System. I hope this visual walkthrough is helping you explore the application.
 
 
 
