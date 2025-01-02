@@ -3,7 +3,11 @@
 
 ### Introduction
 
-Visual guide for The Library Management System (LMS) application. This guide offers a step-by-step walkthrough accompanied by screenshots, illustrating the flow and functionalities of the application.
+This is a visual guide for the Library Management System (LMS) application. It offers a step-by-step walkthrough accompanied by screenshots, illustrating the application's flow and functionalities.
+
+### [Frontend Repo](https://github.com/PX201/library-management-system-frontend)
+### [Backend Repo](https://github.com/PX201/library-management-system-rest-api)
+
 
 ### Home Page
 
